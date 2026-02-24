@@ -1,0 +1,88 @@
+:root{
+    background-color: blanchedalmond;
+    padding: 0%;
+}
+.moviesection{
+    background-color: rgb(213, 172, 123);
+    padding: 20px 40px;
+}
+#searchhere {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(91, 57, 16);
+    margin-right: 10px;
+}
+#searchhere:hover{
+    border: 4px solid rgb(29, 186, 133);
+}
+#btn{
+    background-color:rgb(197, 136, 71);
+    height: 35px;
+    width: 80px;
+    border-radius: 30px;
+    border-style:double;
+    font-weight: bold;
+    border-color: rgb(91, 57, 16);
+    color: whitesmoke;
+    cursor: pointer;
+    padding-right: 28px;
+    padding-left: 14px;
+    font-size: 15px;
+    align-items: center;
+}
+#btn:hover{
+    color:rgb(197, 136, 71);
+    background-color: whitesmoke;
+}
+h1{
+    color:rgb(69, 44, 11);
+    text-align: center;
+}
+#moviedetails {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;           /* spacing between cards */
+    padding: 20px;
+    background-color: antiquewhite;
+}
+
+.moviecard {
+    width: 250px;        /* fixed width */
+    margin: 10px;        /* spacing between cards */
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    overflow: hidden;    /* keeps image inside card */
+    background-color: bisque;
+    text-align: center;
+}
+
+.movieimg img {
+  width: auto;
+  height: auto;         /* keeps original proportions */
+  display: block;
+}
+
+.movieimg img:hover{
+    transform: scale(1.05);
+    opacity: 0.8;
+}
+
+.movieimg {
+  width: 350px;       /* card width */
+  margin: 0 auto;     /* optional: center the image */
+}
+
+
+h2{
+    color:rgb(69, 44, 11);
+    text-align: center;
+}
+.movietitle{
+    font-size: 150%;
+    font-weight: 200;
+    padding: 10px;
+    color: black;
+    text-align: center;
+}
